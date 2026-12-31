@@ -1,6 +1,6 @@
 {
-  "md5checksum": "adac762c7752864c789c8c127c377c0a",
-  "insertpos": "10176.0",
+  "md5checksum": "46ff876ddb7819b79a8cc15cd4444995",
+  "insertpos": "18.39",
   "insertpospeer": "10196.0",
   "pagedetails": {
     "001": {
@@ -28,7 +28,7 @@
       "label": "Pg 2"
     },
     "005": {
-      "index": "108.0",
+      "index": "107.59",
       "style": "\"",
       "number": "+1",
       "label": "Pg 3"
@@ -88,7 +88,7 @@
       "label": "Pg 12"
     },
     "015": {
-      "index": "429.0",
+      "index": "428.58",
       "style": "\"",
       "number": "+1",
       "label": "Pg 13"
@@ -172,13 +172,13 @@
       "label": "Pg 26"
     },
     "029": {
-      "index": "882.0",
+      "index": "881.47",
       "style": "\"",
       "number": "+1",
       "label": "Pg 27"
     },
     "030": {
-      "index": "913.0",
+      "index": "912.49",
       "style": "\"",
       "number": "+1",
       "label": "Pg 28"
@@ -190,7 +190,7 @@
       "label": "Pg 29"
     },
     "032": {
-      "index": "978.0",
+      "index": "977.52",
       "style": "\"",
       "number": "+1",
       "label": "Pg 30"
@@ -214,7 +214,7 @@
       "label": "Pg 33"
     },
     "036": {
-      "index": "1108.0",
+      "index": "1107.50",
       "style": "\"",
       "number": "+1",
       "label": "Pg 34"
@@ -322,7 +322,7 @@
       "label": "Pg 51"
     },
     "054": {
-      "index": "1735.0",
+      "index": "1734.47",
       "style": "\"",
       "number": "+1",
       "label": "Pg 52"
@@ -358,7 +358,7 @@
       "label": "Pg 57"
     },
     "060": {
-      "index": "1929.0",
+      "index": "1928.54",
       "style": "\"",
       "number": "+1",
       "label": "Pg 58"
@@ -370,7 +370,7 @@
       "label": "Pg 59"
     },
     "062": {
-      "index": "1994.0",
+      "index": "1993.51",
       "style": "\"",
       "number": "+1",
       "label": "Pg 60"
@@ -496,7 +496,7 @@
       "label": "Pg 80"
     },
     "083": {
-      "index": "2691.0",
+      "index": "2690.48",
       "style": "\"",
       "number": "+1",
       "label": "Pg 81"
@@ -520,7 +520,7 @@
       "label": "Pg 84"
     },
     "087": {
-      "index": "2833.0",
+      "index": "2832.52",
       "style": "\"",
       "number": "+1",
       "label": "Pg 85"
@@ -562,13 +562,13 @@
       "label": "Pg 91"
     },
     "094": {
-      "index": "3100.0",
+      "index": "3099.49",
       "style": "\"",
       "number": "+1",
       "label": "Pg 92"
     },
     "095": {
-      "index": "3135.0",
+      "index": "3134.50",
       "style": "\"",
       "number": "+1",
       "label": "Pg 93"
@@ -592,7 +592,7 @@
       "label": "Pg 96"
     },
     "099": {
-      "index": "3266.0",
+      "index": "3265.50",
       "style": "\"",
       "number": "+1",
       "label": "Pg 97"
@@ -610,7 +610,7 @@
       "label": "Pg 99"
     },
     "102": {
-      "index": "3369.0",
+      "index": "3368.50",
       "style": "\"",
       "number": "+1",
       "label": "Pg 100"
@@ -622,7 +622,7 @@
       "label": "Pg 101"
     },
     "104": {
-      "index": "3438.0",
+      "index": "3437.45",
       "style": "\"",
       "number": "+1",
       "label": "Pg 102"
@@ -640,7 +640,7 @@
       "label": "Pg 104"
     },
     "107": {
-      "index": "3536.0",
+      "index": "3535.51",
       "style": "\"",
       "number": "+1",
       "label": "Pg 105"
@@ -658,7 +658,7 @@
       "label": "Pg 107"
     },
     "110": {
-      "index": "3641.0",
+      "index": "3640.49",
       "style": "\"",
       "number": "+1",
       "label": "Pg 108"
@@ -694,13 +694,13 @@
       "label": "Pg 113"
     },
     "116": {
-      "index": "3840.0",
+      "index": "3839.51",
       "style": "\"",
       "number": "+1",
       "label": "Pg 114"
     },
     "117": {
-      "index": "3874.0",
+      "index": "3873.49",
       "style": "\"",
       "number": "+1",
       "label": "Pg 115"
@@ -814,7 +814,7 @@
       "label": "Pg 133"
     },
     "136": {
-      "index": "4523.0",
+      "index": "4522.33",
       "style": "\"",
       "number": "+1",
       "label": "Pg 134"
@@ -940,7 +940,7 @@
       "label": "Pg 154"
     },
     "157": {
-      "index": "5229.0",
+      "index": "5228.53",
       "style": "\"",
       "number": "+1",
       "label": "Pg 155"
@@ -952,7 +952,7 @@
       "label": "Pg 156"
     },
     "159": {
-      "index": "5297.0",
+      "index": "5296.53",
       "style": "\"",
       "number": "+1",
       "label": "Pg 157"
@@ -1054,7 +1054,7 @@
       "label": "Pg 173"
     },
     "176": {
-      "index": "5861.0",
+      "index": "5860.52",
       "style": "\"",
       "number": "+1",
       "label": "Pg 174"
@@ -1096,7 +1096,7 @@
       "label": "Pg 180"
     },
     "183": {
-      "index": "6107.0",
+      "index": "6106.47",
       "style": "\"",
       "number": "+1",
       "label": "Pg 181"
@@ -1108,7 +1108,7 @@
       "label": "Pg 182"
     },
     "185": {
-      "index": "6177.0",
+      "index": "6176.47",
       "style": "\"",
       "number": "+1",
       "label": "Pg 183"
@@ -1306,7 +1306,7 @@
       "label": "Pg 215"
     },
     "218": {
-      "index": "7336.0",
+      "index": "7335.44",
       "style": "\"",
       "number": "+1",
       "label": "Pg 216"
@@ -1372,7 +1372,7 @@
       "label": "Pg 226"
     },
     "229": {
-      "index": "7725.0",
+      "index": "7724.55",
       "style": "\"",
       "number": "+1",
       "label": "Pg 227"
@@ -1534,13 +1534,13 @@
       "label": "Pg 253"
     },
     "256": {
-      "index": "8648.0",
+      "index": "8647.52",
       "style": "\"",
       "number": "+1",
       "label": "Pg 254"
     },
     "257": {
-      "index": "8686.0",
+      "index": "8685.55",
       "style": "\"",
       "number": "+1",
       "label": "Pg 255"
@@ -1552,7 +1552,7 @@
       "label": "Pg 256"
     },
     "259": {
-      "index": "8760.0",
+      "index": "8759.49",
       "style": "\"",
       "number": "+1",
       "label": "Pg 257"
@@ -1684,7 +1684,7 @@
       "label": "Pg 278"
     },
     "281": {
-      "index": "9536.0",
+      "index": "9535.49",
       "style": "\"",
       "number": "+1",
       "label": "Pg 279"
@@ -1702,7 +1702,7 @@
       "label": "Pg 281"
     },
     "284": {
-      "index": "9647.0",
+      "index": "9646.54",
       "style": "\"",
       "number": "+1",
       "label": "Pg 282"
