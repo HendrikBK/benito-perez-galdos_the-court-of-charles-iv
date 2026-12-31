@@ -1,8 +1,4 @@
-
-
-
-
-/*
+/#
 THE
 
 Court of Charles IV,
@@ -26,12 +22,12 @@ WILLIAM S. GOTTSBERGER, PUBLISHER
 11 MURRAY STREET
 
 1888
-*/
+#/
 
 
 
 
-/*
+/#
 COPYRIGHT BY
 
 WILLIAM S. GOTTSBERGER
@@ -40,7 +36,7 @@ WILLIAM S. GOTTSBERGER
 
 
 THIS TRANSLATION WAS MADE EXPRESSLY FOR THE PUBLISHER
-*/
+#/
 
 
 
@@ -358,21 +354,21 @@ rightly occurs in the drama of '<i>La mayor piedad de
 Leopoldo el Grànde</i>'):
 
 /*
-<sc>Margarita.</sc> Come, Love!
+<sc>Margarita.</sc>           Come, Love!
 
-<sc>Nadasti.</sc>               Hatred!
+<sc>Nadasti.</sc>                         Hatred!
 
-<sc>Zrin.</sc>                          Doubt!
+<sc>Zrin.</sc>                                    Doubt!
 
-<sc>Cárlos.</sc> Horror!
+<sc>Cárlos.</sc>           Horror!
 
-<sc>Albuquerque.</sc>    Confusion!
+<sc>Albuquerque.</sc>              Confusion!
 
-<sc>Ulrica.</sc>                    Misery!
+<sc>Ulrica.</sc>                              Misery!
 
-                  Let us hope that time will reveal
-<sc>All six together.</sc>   that which you have not
-                    told us.
+                            Let us hope that time will reveal
+<sc>All six together.</sc>             that which you have not
+                              told us.
 */
 
 As this class of literature was falling into neglect
