@@ -1,8 +1,14 @@
 Pg. 10
     conconversation -> conversation
 
+Pg. 26
+    Change double quotes to single quotes in "My Father!" and "My Mother!"
+
 Pg. 36
     by my act." -> by my act.'
+
+Pg. 40
+    Remove quotes after "Ridete cives."
 
 Pg. 42
     Add period after "Otello"
@@ -25,11 +31,20 @@ Pg. 78
 Pg. 105
     Add single quotation mark after "Great Frederick."
 
+Pg. 133
+    Add single quotation mark after "immediate?"
+
 Pg. 176
     Add double quotation mark after "do all that."
 
+Pg. 181
+    Add single quotation mark after "become?"
+
 Pg. 196
     Add period after "horrible anticipations"
+
+Pg. 226
+    Convert single quotation marks to double quotation marks in "Your ladyship"
 
 Pg. 260
     Add acute accent in "Garcia"
