@@ -284,3 +284,113 @@ img {
     margin-bottom:5em;
     font-family:sans-serif, serif;
 }
+
+/* General CSS */
+
+.center {
+    text-align: center;
+    text-indent: 0;
+}
+
+blockquote footer p {
+    text-align: right;
+}
+
+blockquote + p,
+div.poetry + p,
+h3 + p,
+p + p {
+    text-indent: 1em;
+}
+
+p.continued {
+    text-indent: 0;
+}
+
+/* Margins and padding */
+
+.mt-3 {
+    margin-top: 3em;
+}
+
+.mt-5 {
+    margin-top: 5em;
+}
+
+/* Size */
+
+.larger {
+    font-size: 1.25em;
+}
+
+/* Drama block in chapter I */
+
+div.drama-block {
+    display: table;
+    margin: 1.5em auto 1.5em auto;
+    max-width: 85%;
+}
+
+div.drama-block p {
+    display: table-row;
+    text-indent: 0;
+}
+
+div.drama-block p + p {
+    padding-top: 2em;
+}
+
+div.drama-block p span {
+    display: table-cell;
+}
+
+div.drama-block p span.persona {
+    font-variant: small-caps;
+    padding-right: 2em;
+}
+
+div.drama-block p span:last-of-type {
+    text-indent: -1em;
+    padding-left: 1em;
+}
+
+/* Poetry */
+
+div.poetry p {
+    text-align: left;
+    text-indent: 0;
+}
+
+div.poetry p > span {
+    display: block;
+    padding-left: 1em;
+    text-indent: -1em;
+}
+
+div.poetry p > span + br {
+    display: none;
+}
+
+div.poetry p + p {
+    margin-top: 1em;
+}
+
+div.poetry p span.i1{
+    padding-left: 2em;
+    text-indent: -1em;
+}
+
+div.poetry p span.i2{
+    padding-left: 3em;
+    text-indent: -1em;
+}
+
+div.poetry p span.i3{
+    padding-left: 4em;
+    text-indent: -1em;
+}
+
+div.poetry p span.i4{
+    padding-left: 5em;
+    text-indent: -1em;
+}
